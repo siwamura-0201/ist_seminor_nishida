@@ -4,7 +4,6 @@
     "target_rms": 0.1,
     "bw_octaves": 1.4,
     "center_sf_cimg": [
-      2.8,
       4.7,
       7.9,
       13.4,
@@ -16,12 +15,6 @@
     "frequency_unit": "cycles_per_image"
   },
   "stimuli": [
-    {
-      "filename": "cat\\cat_0_sf2.8.png",
-      "species": "cat",
-      "image_id": 0,
-      "center_sf_cimg": 2.8
-    },
     {
       "filename": "cat\\cat_0_sf4.7.png",
       "species": "cat",
@@ -57,12 +50,6 @@
       "species": "cat",
       "image_id": 0,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_1_sf2.8.png",
-      "species": "cat",
-      "image_id": 1,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_1_sf4.7.png",
@@ -101,12 +88,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_2_sf2.8.png",
-      "species": "cat",
-      "image_id": 2,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_2_sf4.7.png",
       "species": "cat",
       "image_id": 2,
@@ -141,12 +122,6 @@
       "species": "cat",
       "image_id": 2,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_3_sf2.8.png",
-      "species": "cat",
-      "image_id": 3,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_3_sf4.7.png",
@@ -185,12 +160,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_4_sf2.8.png",
-      "species": "cat",
-      "image_id": 4,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_4_sf4.7.png",
       "species": "cat",
       "image_id": 4,
@@ -225,12 +194,6 @@
       "species": "cat",
       "image_id": 4,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_5_sf2.8.png",
-      "species": "cat",
-      "image_id": 5,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_5_sf4.7.png",
@@ -269,12 +232,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_6_sf2.8.png",
-      "species": "cat",
-      "image_id": 6,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_6_sf4.7.png",
       "species": "cat",
       "image_id": 6,
@@ -309,12 +266,6 @@
       "species": "cat",
       "image_id": 6,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_7_sf2.8.png",
-      "species": "cat",
-      "image_id": 7,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_7_sf4.7.png",
@@ -353,12 +304,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_8_sf2.8.png",
-      "species": "cat",
-      "image_id": 8,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_8_sf4.7.png",
       "species": "cat",
       "image_id": 8,
@@ -393,12 +338,6 @@
       "species": "cat",
       "image_id": 8,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_9_sf2.8.png",
-      "species": "cat",
-      "image_id": 9,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_9_sf4.7.png",
@@ -437,12 +376,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_10_sf2.8.png",
-      "species": "cat",
-      "image_id": 10,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_10_sf4.7.png",
       "species": "cat",
       "image_id": 10,
@@ -477,12 +410,6 @@
       "species": "cat",
       "image_id": 10,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_11_sf2.8.png",
-      "species": "cat",
-      "image_id": 11,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_11_sf4.7.png",
@@ -521,12 +448,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_12_sf2.8.png",
-      "species": "cat",
-      "image_id": 12,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_12_sf4.7.png",
       "species": "cat",
       "image_id": 12,
@@ -561,12 +482,6 @@
       "species": "cat",
       "image_id": 12,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_13_sf2.8.png",
-      "species": "cat",
-      "image_id": 13,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_13_sf4.7.png",
@@ -605,12 +520,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_14_sf2.8.png",
-      "species": "cat",
-      "image_id": 14,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_14_sf4.7.png",
       "species": "cat",
       "image_id": 14,
@@ -645,12 +554,6 @@
       "species": "cat",
       "image_id": 14,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_15_sf2.8.png",
-      "species": "cat",
-      "image_id": 15,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_15_sf4.7.png",
@@ -689,12 +592,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_16_sf2.8.png",
-      "species": "cat",
-      "image_id": 16,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_16_sf4.7.png",
       "species": "cat",
       "image_id": 16,
@@ -729,12 +626,6 @@
       "species": "cat",
       "image_id": 16,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_17_sf2.8.png",
-      "species": "cat",
-      "image_id": 17,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_17_sf4.7.png",
@@ -773,12 +664,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_18_sf2.8.png",
-      "species": "cat",
-      "image_id": 18,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_18_sf4.7.png",
       "species": "cat",
       "image_id": 18,
@@ -813,12 +698,6 @@
       "species": "cat",
       "image_id": 18,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_19_sf2.8.png",
-      "species": "cat",
-      "image_id": 19,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_19_sf4.7.png",
@@ -857,12 +736,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_20_sf2.8.png",
-      "species": "cat",
-      "image_id": 20,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_20_sf4.7.png",
       "species": "cat",
       "image_id": 20,
@@ -897,12 +770,6 @@
       "species": "cat",
       "image_id": 20,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_21_sf2.8.png",
-      "species": "cat",
-      "image_id": 21,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_21_sf4.7.png",
@@ -941,12 +808,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_22_sf2.8.png",
-      "species": "cat",
-      "image_id": 22,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_22_sf4.7.png",
       "species": "cat",
       "image_id": 22,
@@ -981,12 +842,6 @@
       "species": "cat",
       "image_id": 22,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_23_sf2.8.png",
-      "species": "cat",
-      "image_id": 23,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_23_sf4.7.png",
@@ -1025,12 +880,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_24_sf2.8.png",
-      "species": "cat",
-      "image_id": 24,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_24_sf4.7.png",
       "species": "cat",
       "image_id": 24,
@@ -1065,12 +914,6 @@
       "species": "cat",
       "image_id": 24,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_25_sf2.8.png",
-      "species": "cat",
-      "image_id": 25,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_25_sf4.7.png",
@@ -1109,12 +952,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_26_sf2.8.png",
-      "species": "cat",
-      "image_id": 26,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_26_sf4.7.png",
       "species": "cat",
       "image_id": 26,
@@ -1149,12 +986,6 @@
       "species": "cat",
       "image_id": 26,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_27_sf2.8.png",
-      "species": "cat",
-      "image_id": 27,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_27_sf4.7.png",
@@ -1193,12 +1024,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_28_sf2.8.png",
-      "species": "cat",
-      "image_id": 28,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_28_sf4.7.png",
       "species": "cat",
       "image_id": 28,
@@ -1233,12 +1058,6 @@
       "species": "cat",
       "image_id": 28,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_29_sf2.8.png",
-      "species": "cat",
-      "image_id": 29,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_29_sf4.7.png",
@@ -1277,12 +1096,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_30_sf2.8.png",
-      "species": "cat",
-      "image_id": 30,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_30_sf4.7.png",
       "species": "cat",
       "image_id": 30,
@@ -1317,12 +1130,6 @@
       "species": "cat",
       "image_id": 30,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_31_sf2.8.png",
-      "species": "cat",
-      "image_id": 31,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_31_sf4.7.png",
@@ -1361,12 +1168,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_32_sf2.8.png",
-      "species": "cat",
-      "image_id": 32,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_32_sf4.7.png",
       "species": "cat",
       "image_id": 32,
@@ -1401,12 +1202,6 @@
       "species": "cat",
       "image_id": 32,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_33_sf2.8.png",
-      "species": "cat",
-      "image_id": 33,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_33_sf4.7.png",
@@ -1445,12 +1240,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_34_sf2.8.png",
-      "species": "cat",
-      "image_id": 34,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_34_sf4.7.png",
       "species": "cat",
       "image_id": 34,
@@ -1485,12 +1274,6 @@
       "species": "cat",
       "image_id": 34,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_35_sf2.8.png",
-      "species": "cat",
-      "image_id": 35,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_35_sf4.7.png",
@@ -1529,12 +1312,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_36_sf2.8.png",
-      "species": "cat",
-      "image_id": 36,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_36_sf4.7.png",
       "species": "cat",
       "image_id": 36,
@@ -1569,12 +1346,6 @@
       "species": "cat",
       "image_id": 36,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_37_sf2.8.png",
-      "species": "cat",
-      "image_id": 37,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_37_sf4.7.png",
@@ -1613,12 +1384,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_38_sf2.8.png",
-      "species": "cat",
-      "image_id": 38,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_38_sf4.7.png",
       "species": "cat",
       "image_id": 38,
@@ -1653,12 +1418,6 @@
       "species": "cat",
       "image_id": 38,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_39_sf2.8.png",
-      "species": "cat",
-      "image_id": 39,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_39_sf4.7.png",
@@ -1697,12 +1456,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_40_sf2.8.png",
-      "species": "cat",
-      "image_id": 40,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_40_sf4.7.png",
       "species": "cat",
       "image_id": 40,
@@ -1737,12 +1490,6 @@
       "species": "cat",
       "image_id": 40,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_41_sf2.8.png",
-      "species": "cat",
-      "image_id": 41,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_41_sf4.7.png",
@@ -1781,12 +1528,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_42_sf2.8.png",
-      "species": "cat",
-      "image_id": 42,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_42_sf4.7.png",
       "species": "cat",
       "image_id": 42,
@@ -1821,12 +1562,6 @@
       "species": "cat",
       "image_id": 42,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_43_sf2.8.png",
-      "species": "cat",
-      "image_id": 43,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_43_sf4.7.png",
@@ -1865,12 +1600,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_44_sf2.8.png",
-      "species": "cat",
-      "image_id": 44,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_44_sf4.7.png",
       "species": "cat",
       "image_id": 44,
@@ -1905,12 +1634,6 @@
       "species": "cat",
       "image_id": 44,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_45_sf2.8.png",
-      "species": "cat",
-      "image_id": 45,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_45_sf4.7.png",
@@ -1949,12 +1672,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_46_sf2.8.png",
-      "species": "cat",
-      "image_id": 46,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_46_sf4.7.png",
       "species": "cat",
       "image_id": 46,
@@ -1989,12 +1706,6 @@
       "species": "cat",
       "image_id": 46,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_47_sf2.8.png",
-      "species": "cat",
-      "image_id": 47,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_47_sf4.7.png",
@@ -2033,12 +1744,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_48_sf2.8.png",
-      "species": "cat",
-      "image_id": 48,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_48_sf4.7.png",
       "species": "cat",
       "image_id": 48,
@@ -2073,12 +1778,6 @@
       "species": "cat",
       "image_id": 48,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_49_sf2.8.png",
-      "species": "cat",
-      "image_id": 49,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_49_sf4.7.png",
@@ -2117,12 +1816,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_50_sf2.8.png",
-      "species": "cat",
-      "image_id": 50,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_50_sf4.7.png",
       "species": "cat",
       "image_id": 50,
@@ -2157,12 +1850,6 @@
       "species": "cat",
       "image_id": 50,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_51_sf2.8.png",
-      "species": "cat",
-      "image_id": 51,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_51_sf4.7.png",
@@ -2201,12 +1888,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_52_sf2.8.png",
-      "species": "cat",
-      "image_id": 52,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_52_sf4.7.png",
       "species": "cat",
       "image_id": 52,
@@ -2241,12 +1922,6 @@
       "species": "cat",
       "image_id": 52,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_53_sf2.8.png",
-      "species": "cat",
-      "image_id": 53,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_53_sf4.7.png",
@@ -2285,12 +1960,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_54_sf2.8.png",
-      "species": "cat",
-      "image_id": 54,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_54_sf4.7.png",
       "species": "cat",
       "image_id": 54,
@@ -2325,12 +1994,6 @@
       "species": "cat",
       "image_id": 54,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_55_sf2.8.png",
-      "species": "cat",
-      "image_id": 55,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_55_sf4.7.png",
@@ -2369,12 +2032,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_56_sf2.8.png",
-      "species": "cat",
-      "image_id": 56,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_56_sf4.7.png",
       "species": "cat",
       "image_id": 56,
@@ -2409,12 +2066,6 @@
       "species": "cat",
       "image_id": 56,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_57_sf2.8.png",
-      "species": "cat",
-      "image_id": 57,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_57_sf4.7.png",
@@ -2453,12 +2104,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_58_sf2.8.png",
-      "species": "cat",
-      "image_id": 58,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_58_sf4.7.png",
       "species": "cat",
       "image_id": 58,
@@ -2493,12 +2138,6 @@
       "species": "cat",
       "image_id": 58,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_59_sf2.8.png",
-      "species": "cat",
-      "image_id": 59,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_59_sf4.7.png",
@@ -2537,12 +2176,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_60_sf2.8.png",
-      "species": "cat",
-      "image_id": 60,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_60_sf4.7.png",
       "species": "cat",
       "image_id": 60,
@@ -2577,12 +2210,6 @@
       "species": "cat",
       "image_id": 60,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_61_sf2.8.png",
-      "species": "cat",
-      "image_id": 61,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_61_sf4.7.png",
@@ -2621,12 +2248,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_62_sf2.8.png",
-      "species": "cat",
-      "image_id": 62,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_62_sf4.7.png",
       "species": "cat",
       "image_id": 62,
@@ -2661,12 +2282,6 @@
       "species": "cat",
       "image_id": 62,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_63_sf2.8.png",
-      "species": "cat",
-      "image_id": 63,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_63_sf4.7.png",
@@ -2705,12 +2320,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_64_sf2.8.png",
-      "species": "cat",
-      "image_id": 64,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_64_sf4.7.png",
       "species": "cat",
       "image_id": 64,
@@ -2745,12 +2354,6 @@
       "species": "cat",
       "image_id": 64,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_65_sf2.8.png",
-      "species": "cat",
-      "image_id": 65,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_65_sf4.7.png",
@@ -2789,12 +2392,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_66_sf2.8.png",
-      "species": "cat",
-      "image_id": 66,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_66_sf4.7.png",
       "species": "cat",
       "image_id": 66,
@@ -2829,12 +2426,6 @@
       "species": "cat",
       "image_id": 66,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_67_sf2.8.png",
-      "species": "cat",
-      "image_id": 67,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_67_sf4.7.png",
@@ -2873,12 +2464,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_68_sf2.8.png",
-      "species": "cat",
-      "image_id": 68,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_68_sf4.7.png",
       "species": "cat",
       "image_id": 68,
@@ -2913,12 +2498,6 @@
       "species": "cat",
       "image_id": 68,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_69_sf2.8.png",
-      "species": "cat",
-      "image_id": 69,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_69_sf4.7.png",
@@ -2957,12 +2536,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_70_sf2.8.png",
-      "species": "cat",
-      "image_id": 70,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_70_sf4.7.png",
       "species": "cat",
       "image_id": 70,
@@ -2997,12 +2570,6 @@
       "species": "cat",
       "image_id": 70,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_71_sf2.8.png",
-      "species": "cat",
-      "image_id": 71,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_71_sf4.7.png",
@@ -3041,12 +2608,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_72_sf2.8.png",
-      "species": "cat",
-      "image_id": 72,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_72_sf4.7.png",
       "species": "cat",
       "image_id": 72,
@@ -3081,12 +2642,6 @@
       "species": "cat",
       "image_id": 72,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_73_sf2.8.png",
-      "species": "cat",
-      "image_id": 73,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_73_sf4.7.png",
@@ -3125,12 +2680,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_74_sf2.8.png",
-      "species": "cat",
-      "image_id": 74,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_74_sf4.7.png",
       "species": "cat",
       "image_id": 74,
@@ -3165,12 +2714,6 @@
       "species": "cat",
       "image_id": 74,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_75_sf2.8.png",
-      "species": "cat",
-      "image_id": 75,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_75_sf4.7.png",
@@ -3209,12 +2752,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_76_sf2.8.png",
-      "species": "cat",
-      "image_id": 76,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_76_sf4.7.png",
       "species": "cat",
       "image_id": 76,
@@ -3249,12 +2786,6 @@
       "species": "cat",
       "image_id": 76,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_77_sf2.8.png",
-      "species": "cat",
-      "image_id": 77,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_77_sf4.7.png",
@@ -3293,12 +2824,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_78_sf2.8.png",
-      "species": "cat",
-      "image_id": 78,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_78_sf4.7.png",
       "species": "cat",
       "image_id": 78,
@@ -3333,12 +2858,6 @@
       "species": "cat",
       "image_id": 78,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_79_sf2.8.png",
-      "species": "cat",
-      "image_id": 79,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_79_sf4.7.png",
@@ -3377,12 +2896,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_80_sf2.8.png",
-      "species": "cat",
-      "image_id": 80,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_80_sf4.7.png",
       "species": "cat",
       "image_id": 80,
@@ -3417,12 +2930,6 @@
       "species": "cat",
       "image_id": 80,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_81_sf2.8.png",
-      "species": "cat",
-      "image_id": 81,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_81_sf4.7.png",
@@ -3461,12 +2968,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_82_sf2.8.png",
-      "species": "cat",
-      "image_id": 82,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_82_sf4.7.png",
       "species": "cat",
       "image_id": 82,
@@ -3501,12 +3002,6 @@
       "species": "cat",
       "image_id": 82,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_83_sf2.8.png",
-      "species": "cat",
-      "image_id": 83,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_83_sf4.7.png",
@@ -3545,12 +3040,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_84_sf2.8.png",
-      "species": "cat",
-      "image_id": 84,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_84_sf4.7.png",
       "species": "cat",
       "image_id": 84,
@@ -3585,12 +3074,6 @@
       "species": "cat",
       "image_id": 84,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_85_sf2.8.png",
-      "species": "cat",
-      "image_id": 85,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_85_sf4.7.png",
@@ -3629,12 +3112,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_86_sf2.8.png",
-      "species": "cat",
-      "image_id": 86,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_86_sf4.7.png",
       "species": "cat",
       "image_id": 86,
@@ -3669,12 +3146,6 @@
       "species": "cat",
       "image_id": 86,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_87_sf2.8.png",
-      "species": "cat",
-      "image_id": 87,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_87_sf4.7.png",
@@ -3713,12 +3184,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_88_sf2.8.png",
-      "species": "cat",
-      "image_id": 88,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_88_sf4.7.png",
       "species": "cat",
       "image_id": 88,
@@ -3753,12 +3218,6 @@
       "species": "cat",
       "image_id": 88,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_89_sf2.8.png",
-      "species": "cat",
-      "image_id": 89,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_89_sf4.7.png",
@@ -3797,12 +3256,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_90_sf2.8.png",
-      "species": "cat",
-      "image_id": 90,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_90_sf4.7.png",
       "species": "cat",
       "image_id": 90,
@@ -3837,12 +3290,6 @@
       "species": "cat",
       "image_id": 90,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_91_sf2.8.png",
-      "species": "cat",
-      "image_id": 91,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_91_sf4.7.png",
@@ -3881,12 +3328,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_92_sf2.8.png",
-      "species": "cat",
-      "image_id": 92,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_92_sf4.7.png",
       "species": "cat",
       "image_id": 92,
@@ -3921,12 +3362,6 @@
       "species": "cat",
       "image_id": 92,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_93_sf2.8.png",
-      "species": "cat",
-      "image_id": 93,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_93_sf4.7.png",
@@ -3965,12 +3400,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_94_sf2.8.png",
-      "species": "cat",
-      "image_id": 94,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_94_sf4.7.png",
       "species": "cat",
       "image_id": 94,
@@ -4005,12 +3434,6 @@
       "species": "cat",
       "image_id": 94,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_95_sf2.8.png",
-      "species": "cat",
-      "image_id": 95,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_95_sf4.7.png",
@@ -4049,12 +3472,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_96_sf2.8.png",
-      "species": "cat",
-      "image_id": 96,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_96_sf4.7.png",
       "species": "cat",
       "image_id": 96,
@@ -4089,12 +3506,6 @@
       "species": "cat",
       "image_id": 96,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_97_sf2.8.png",
-      "species": "cat",
-      "image_id": 97,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_97_sf4.7.png",
@@ -4133,12 +3544,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_98_sf2.8.png",
-      "species": "cat",
-      "image_id": 98,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_98_sf4.7.png",
       "species": "cat",
       "image_id": 98,
@@ -4173,12 +3578,6 @@
       "species": "cat",
       "image_id": 98,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_99_sf2.8.png",
-      "species": "cat",
-      "image_id": 99,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_99_sf4.7.png",
@@ -4217,12 +3616,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_100_sf2.8.png",
-      "species": "cat",
-      "image_id": 100,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_100_sf4.7.png",
       "species": "cat",
       "image_id": 100,
@@ -4257,12 +3650,6 @@
       "species": "cat",
       "image_id": 100,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_101_sf2.8.png",
-      "species": "cat",
-      "image_id": 101,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_101_sf4.7.png",
@@ -4301,12 +3688,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_102_sf2.8.png",
-      "species": "cat",
-      "image_id": 102,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_102_sf4.7.png",
       "species": "cat",
       "image_id": 102,
@@ -4341,12 +3722,6 @@
       "species": "cat",
       "image_id": 102,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_103_sf2.8.png",
-      "species": "cat",
-      "image_id": 103,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_103_sf4.7.png",
@@ -4385,12 +3760,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_104_sf2.8.png",
-      "species": "cat",
-      "image_id": 104,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_104_sf4.7.png",
       "species": "cat",
       "image_id": 104,
@@ -4425,12 +3794,6 @@
       "species": "cat",
       "image_id": 104,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_105_sf2.8.png",
-      "species": "cat",
-      "image_id": 105,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_105_sf4.7.png",
@@ -4469,12 +3832,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_106_sf2.8.png",
-      "species": "cat",
-      "image_id": 106,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_106_sf4.7.png",
       "species": "cat",
       "image_id": 106,
@@ -4509,12 +3866,6 @@
       "species": "cat",
       "image_id": 106,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_107_sf2.8.png",
-      "species": "cat",
-      "image_id": 107,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_107_sf4.7.png",
@@ -4553,12 +3904,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_108_sf2.8.png",
-      "species": "cat",
-      "image_id": 108,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_108_sf4.7.png",
       "species": "cat",
       "image_id": 108,
@@ -4593,12 +3938,6 @@
       "species": "cat",
       "image_id": 108,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_109_sf2.8.png",
-      "species": "cat",
-      "image_id": 109,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_109_sf4.7.png",
@@ -4637,12 +3976,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_110_sf2.8.png",
-      "species": "cat",
-      "image_id": 110,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_110_sf4.7.png",
       "species": "cat",
       "image_id": 110,
@@ -4677,12 +4010,6 @@
       "species": "cat",
       "image_id": 110,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_111_sf2.8.png",
-      "species": "cat",
-      "image_id": 111,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_111_sf4.7.png",
@@ -4721,12 +4048,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_112_sf2.8.png",
-      "species": "cat",
-      "image_id": 112,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_112_sf4.7.png",
       "species": "cat",
       "image_id": 112,
@@ -4761,12 +4082,6 @@
       "species": "cat",
       "image_id": 112,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_113_sf2.8.png",
-      "species": "cat",
-      "image_id": 113,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_113_sf4.7.png",
@@ -4805,12 +4120,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_114_sf2.8.png",
-      "species": "cat",
-      "image_id": 114,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_114_sf4.7.png",
       "species": "cat",
       "image_id": 114,
@@ -4845,12 +4154,6 @@
       "species": "cat",
       "image_id": 114,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_115_sf2.8.png",
-      "species": "cat",
-      "image_id": 115,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_115_sf4.7.png",
@@ -4889,12 +4192,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_116_sf2.8.png",
-      "species": "cat",
-      "image_id": 116,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_116_sf4.7.png",
       "species": "cat",
       "image_id": 116,
@@ -4929,12 +4226,6 @@
       "species": "cat",
       "image_id": 116,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_117_sf2.8.png",
-      "species": "cat",
-      "image_id": 117,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_117_sf4.7.png",
@@ -4973,12 +4264,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_118_sf2.8.png",
-      "species": "cat",
-      "image_id": 118,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_118_sf4.7.png",
       "species": "cat",
       "image_id": 118,
@@ -5013,12 +4298,6 @@
       "species": "cat",
       "image_id": 118,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_119_sf2.8.png",
-      "species": "cat",
-      "image_id": 119,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_119_sf4.7.png",
@@ -5057,12 +4336,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_120_sf2.8.png",
-      "species": "cat",
-      "image_id": 120,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_120_sf4.7.png",
       "species": "cat",
       "image_id": 120,
@@ -5097,12 +4370,6 @@
       "species": "cat",
       "image_id": 120,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_121_sf2.8.png",
-      "species": "cat",
-      "image_id": 121,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_121_sf4.7.png",
@@ -5141,12 +4408,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_122_sf2.8.png",
-      "species": "cat",
-      "image_id": 122,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_122_sf4.7.png",
       "species": "cat",
       "image_id": 122,
@@ -5181,12 +4442,6 @@
       "species": "cat",
       "image_id": 122,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_123_sf2.8.png",
-      "species": "cat",
-      "image_id": 123,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_123_sf4.7.png",
@@ -5225,12 +4480,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_124_sf2.8.png",
-      "species": "cat",
-      "image_id": 124,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_124_sf4.7.png",
       "species": "cat",
       "image_id": 124,
@@ -5265,12 +4514,6 @@
       "species": "cat",
       "image_id": 124,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_125_sf2.8.png",
-      "species": "cat",
-      "image_id": 125,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_125_sf4.7.png",
@@ -5309,12 +4552,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_126_sf2.8.png",
-      "species": "cat",
-      "image_id": 126,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_126_sf4.7.png",
       "species": "cat",
       "image_id": 126,
@@ -5349,12 +4586,6 @@
       "species": "cat",
       "image_id": 126,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_127_sf2.8.png",
-      "species": "cat",
-      "image_id": 127,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_127_sf4.7.png",
@@ -5393,12 +4624,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_128_sf2.8.png",
-      "species": "cat",
-      "image_id": 128,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_128_sf4.7.png",
       "species": "cat",
       "image_id": 128,
@@ -5433,12 +4658,6 @@
       "species": "cat",
       "image_id": 128,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_129_sf2.8.png",
-      "species": "cat",
-      "image_id": 129,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_129_sf4.7.png",
@@ -5477,12 +4696,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_130_sf2.8.png",
-      "species": "cat",
-      "image_id": 130,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_130_sf4.7.png",
       "species": "cat",
       "image_id": 130,
@@ -5517,12 +4730,6 @@
       "species": "cat",
       "image_id": 130,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_131_sf2.8.png",
-      "species": "cat",
-      "image_id": 131,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_131_sf4.7.png",
@@ -5561,12 +4768,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_132_sf2.8.png",
-      "species": "cat",
-      "image_id": 132,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_132_sf4.7.png",
       "species": "cat",
       "image_id": 132,
@@ -5601,12 +4802,6 @@
       "species": "cat",
       "image_id": 132,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_133_sf2.8.png",
-      "species": "cat",
-      "image_id": 133,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_133_sf4.7.png",
@@ -5645,12 +4840,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_134_sf2.8.png",
-      "species": "cat",
-      "image_id": 134,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_134_sf4.7.png",
       "species": "cat",
       "image_id": 134,
@@ -5685,12 +4874,6 @@
       "species": "cat",
       "image_id": 134,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_135_sf2.8.png",
-      "species": "cat",
-      "image_id": 135,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_135_sf4.7.png",
@@ -5729,12 +4912,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_136_sf2.8.png",
-      "species": "cat",
-      "image_id": 136,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_136_sf4.7.png",
       "species": "cat",
       "image_id": 136,
@@ -5769,12 +4946,6 @@
       "species": "cat",
       "image_id": 136,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_137_sf2.8.png",
-      "species": "cat",
-      "image_id": 137,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_137_sf4.7.png",
@@ -5813,12 +4984,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_138_sf2.8.png",
-      "species": "cat",
-      "image_id": 138,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_138_sf4.7.png",
       "species": "cat",
       "image_id": 138,
@@ -5853,12 +5018,6 @@
       "species": "cat",
       "image_id": 138,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_139_sf2.8.png",
-      "species": "cat",
-      "image_id": 139,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_139_sf4.7.png",
@@ -5897,12 +5056,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_140_sf2.8.png",
-      "species": "cat",
-      "image_id": 140,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_140_sf4.7.png",
       "species": "cat",
       "image_id": 140,
@@ -5937,12 +5090,6 @@
       "species": "cat",
       "image_id": 140,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_141_sf2.8.png",
-      "species": "cat",
-      "image_id": 141,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_141_sf4.7.png",
@@ -5981,12 +5128,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_142_sf2.8.png",
-      "species": "cat",
-      "image_id": 142,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_142_sf4.7.png",
       "species": "cat",
       "image_id": 142,
@@ -6021,12 +5162,6 @@
       "species": "cat",
       "image_id": 142,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_143_sf2.8.png",
-      "species": "cat",
-      "image_id": 143,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_143_sf4.7.png",
@@ -6065,12 +5200,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_144_sf2.8.png",
-      "species": "cat",
-      "image_id": 144,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_144_sf4.7.png",
       "species": "cat",
       "image_id": 144,
@@ -6105,12 +5234,6 @@
       "species": "cat",
       "image_id": 144,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_145_sf2.8.png",
-      "species": "cat",
-      "image_id": 145,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_145_sf4.7.png",
@@ -6149,12 +5272,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_146_sf2.8.png",
-      "species": "cat",
-      "image_id": 146,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_146_sf4.7.png",
       "species": "cat",
       "image_id": 146,
@@ -6189,12 +5306,6 @@
       "species": "cat",
       "image_id": 146,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_147_sf2.8.png",
-      "species": "cat",
-      "image_id": 147,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_147_sf4.7.png",
@@ -6233,12 +5344,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_148_sf2.8.png",
-      "species": "cat",
-      "image_id": 148,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_148_sf4.7.png",
       "species": "cat",
       "image_id": 148,
@@ -6273,12 +5378,6 @@
       "species": "cat",
       "image_id": 148,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_149_sf2.8.png",
-      "species": "cat",
-      "image_id": 149,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_149_sf4.7.png",
@@ -6317,12 +5416,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_150_sf2.8.png",
-      "species": "cat",
-      "image_id": 150,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_150_sf4.7.png",
       "species": "cat",
       "image_id": 150,
@@ -6357,12 +5450,6 @@
       "species": "cat",
       "image_id": 150,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_151_sf2.8.png",
-      "species": "cat",
-      "image_id": 151,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_151_sf4.7.png",
@@ -6401,12 +5488,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_152_sf2.8.png",
-      "species": "cat",
-      "image_id": 152,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_152_sf4.7.png",
       "species": "cat",
       "image_id": 152,
@@ -6441,12 +5522,6 @@
       "species": "cat",
       "image_id": 152,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_153_sf2.8.png",
-      "species": "cat",
-      "image_id": 153,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_153_sf4.7.png",
@@ -6485,12 +5560,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_154_sf2.8.png",
-      "species": "cat",
-      "image_id": 154,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_154_sf4.7.png",
       "species": "cat",
       "image_id": 154,
@@ -6525,12 +5594,6 @@
       "species": "cat",
       "image_id": 154,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_155_sf2.8.png",
-      "species": "cat",
-      "image_id": 155,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_155_sf4.7.png",
@@ -6569,12 +5632,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_156_sf2.8.png",
-      "species": "cat",
-      "image_id": 156,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_156_sf4.7.png",
       "species": "cat",
       "image_id": 156,
@@ -6609,12 +5666,6 @@
       "species": "cat",
       "image_id": 156,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_157_sf2.8.png",
-      "species": "cat",
-      "image_id": 157,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_157_sf4.7.png",
@@ -6653,12 +5704,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_158_sf2.8.png",
-      "species": "cat",
-      "image_id": 158,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_158_sf4.7.png",
       "species": "cat",
       "image_id": 158,
@@ -6693,12 +5738,6 @@
       "species": "cat",
       "image_id": 158,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_159_sf2.8.png",
-      "species": "cat",
-      "image_id": 159,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_159_sf4.7.png",
@@ -6737,12 +5776,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_160_sf2.8.png",
-      "species": "cat",
-      "image_id": 160,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_160_sf4.7.png",
       "species": "cat",
       "image_id": 160,
@@ -6777,12 +5810,6 @@
       "species": "cat",
       "image_id": 160,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_161_sf2.8.png",
-      "species": "cat",
-      "image_id": 161,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_161_sf4.7.png",
@@ -6821,12 +5848,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_162_sf2.8.png",
-      "species": "cat",
-      "image_id": 162,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_162_sf4.7.png",
       "species": "cat",
       "image_id": 162,
@@ -6861,12 +5882,6 @@
       "species": "cat",
       "image_id": 162,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_163_sf2.8.png",
-      "species": "cat",
-      "image_id": 163,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_163_sf4.7.png",
@@ -6905,12 +5920,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_164_sf2.8.png",
-      "species": "cat",
-      "image_id": 164,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_164_sf4.7.png",
       "species": "cat",
       "image_id": 164,
@@ -6945,12 +5954,6 @@
       "species": "cat",
       "image_id": 164,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_165_sf2.8.png",
-      "species": "cat",
-      "image_id": 165,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_165_sf4.7.png",
@@ -6989,12 +5992,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_166_sf2.8.png",
-      "species": "cat",
-      "image_id": 166,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_166_sf4.7.png",
       "species": "cat",
       "image_id": 166,
@@ -7029,12 +6026,6 @@
       "species": "cat",
       "image_id": 166,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_167_sf2.8.png",
-      "species": "cat",
-      "image_id": 167,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_167_sf4.7.png",
@@ -7073,12 +6064,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_168_sf2.8.png",
-      "species": "cat",
-      "image_id": 168,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_168_sf4.7.png",
       "species": "cat",
       "image_id": 168,
@@ -7113,12 +6098,6 @@
       "species": "cat",
       "image_id": 168,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_169_sf2.8.png",
-      "species": "cat",
-      "image_id": 169,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_169_sf4.7.png",
@@ -7157,12 +6136,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_170_sf2.8.png",
-      "species": "cat",
-      "image_id": 170,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_170_sf4.7.png",
       "species": "cat",
       "image_id": 170,
@@ -7197,12 +6170,6 @@
       "species": "cat",
       "image_id": 170,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_171_sf2.8.png",
-      "species": "cat",
-      "image_id": 171,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_171_sf4.7.png",
@@ -7241,12 +6208,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_172_sf2.8.png",
-      "species": "cat",
-      "image_id": 172,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_172_sf4.7.png",
       "species": "cat",
       "image_id": 172,
@@ -7281,12 +6242,6 @@
       "species": "cat",
       "image_id": 172,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_173_sf2.8.png",
-      "species": "cat",
-      "image_id": 173,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_173_sf4.7.png",
@@ -7325,12 +6280,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_174_sf2.8.png",
-      "species": "cat",
-      "image_id": 174,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_174_sf4.7.png",
       "species": "cat",
       "image_id": 174,
@@ -7365,12 +6314,6 @@
       "species": "cat",
       "image_id": 174,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_175_sf2.8.png",
-      "species": "cat",
-      "image_id": 175,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_175_sf4.7.png",
@@ -7409,12 +6352,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_176_sf2.8.png",
-      "species": "cat",
-      "image_id": 176,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_176_sf4.7.png",
       "species": "cat",
       "image_id": 176,
@@ -7449,12 +6386,6 @@
       "species": "cat",
       "image_id": 176,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_177_sf2.8.png",
-      "species": "cat",
-      "image_id": 177,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_177_sf4.7.png",
@@ -7493,12 +6424,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_178_sf2.8.png",
-      "species": "cat",
-      "image_id": 178,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_178_sf4.7.png",
       "species": "cat",
       "image_id": 178,
@@ -7533,12 +6458,6 @@
       "species": "cat",
       "image_id": 178,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_179_sf2.8.png",
-      "species": "cat",
-      "image_id": 179,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_179_sf4.7.png",
@@ -7577,12 +6496,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_180_sf2.8.png",
-      "species": "cat",
-      "image_id": 180,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_180_sf4.7.png",
       "species": "cat",
       "image_id": 180,
@@ -7617,12 +6530,6 @@
       "species": "cat",
       "image_id": 180,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_181_sf2.8.png",
-      "species": "cat",
-      "image_id": 181,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_181_sf4.7.png",
@@ -7661,12 +6568,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_182_sf2.8.png",
-      "species": "cat",
-      "image_id": 182,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_182_sf4.7.png",
       "species": "cat",
       "image_id": 182,
@@ -7701,12 +6602,6 @@
       "species": "cat",
       "image_id": 182,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_183_sf2.8.png",
-      "species": "cat",
-      "image_id": 183,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_183_sf4.7.png",
@@ -7745,12 +6640,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_184_sf2.8.png",
-      "species": "cat",
-      "image_id": 184,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_184_sf4.7.png",
       "species": "cat",
       "image_id": 184,
@@ -7785,12 +6674,6 @@
       "species": "cat",
       "image_id": 184,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_185_sf2.8.png",
-      "species": "cat",
-      "image_id": 185,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_185_sf4.7.png",
@@ -7829,12 +6712,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_186_sf2.8.png",
-      "species": "cat",
-      "image_id": 186,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_186_sf4.7.png",
       "species": "cat",
       "image_id": 186,
@@ -7869,12 +6746,6 @@
       "species": "cat",
       "image_id": 186,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_187_sf2.8.png",
-      "species": "cat",
-      "image_id": 187,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_187_sf4.7.png",
@@ -7913,12 +6784,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_188_sf2.8.png",
-      "species": "cat",
-      "image_id": 188,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_188_sf4.7.png",
       "species": "cat",
       "image_id": 188,
@@ -7953,12 +6818,6 @@
       "species": "cat",
       "image_id": 188,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_189_sf2.8.png",
-      "species": "cat",
-      "image_id": 189,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_189_sf4.7.png",
@@ -7997,12 +6856,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_190_sf2.8.png",
-      "species": "cat",
-      "image_id": 190,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_190_sf4.7.png",
       "species": "cat",
       "image_id": 190,
@@ -8037,12 +6890,6 @@
       "species": "cat",
       "image_id": 190,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_191_sf2.8.png",
-      "species": "cat",
-      "image_id": 191,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_191_sf4.7.png",
@@ -8081,12 +6928,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_192_sf2.8.png",
-      "species": "cat",
-      "image_id": 192,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_192_sf4.7.png",
       "species": "cat",
       "image_id": 192,
@@ -8121,12 +6962,6 @@
       "species": "cat",
       "image_id": 192,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_193_sf2.8.png",
-      "species": "cat",
-      "image_id": 193,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_193_sf4.7.png",
@@ -8165,12 +7000,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_194_sf2.8.png",
-      "species": "cat",
-      "image_id": 194,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_194_sf4.7.png",
       "species": "cat",
       "image_id": 194,
@@ -8205,12 +7034,6 @@
       "species": "cat",
       "image_id": 194,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_195_sf2.8.png",
-      "species": "cat",
-      "image_id": 195,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_195_sf4.7.png",
@@ -8249,12 +7072,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_196_sf2.8.png",
-      "species": "cat",
-      "image_id": 196,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_196_sf4.7.png",
       "species": "cat",
       "image_id": 196,
@@ -8289,12 +7106,6 @@
       "species": "cat",
       "image_id": 196,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_197_sf2.8.png",
-      "species": "cat",
-      "image_id": 197,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_197_sf4.7.png",
@@ -8333,12 +7144,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "cat\\cat_198_sf2.8.png",
-      "species": "cat",
-      "image_id": 198,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "cat\\cat_198_sf4.7.png",
       "species": "cat",
       "image_id": 198,
@@ -8373,12 +7178,6 @@
       "species": "cat",
       "image_id": 198,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "cat\\cat_199_sf2.8.png",
-      "species": "cat",
-      "image_id": 199,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "cat\\cat_199_sf4.7.png",
@@ -8417,12 +7216,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_0_sf2.8.png",
-      "species": "dog",
-      "image_id": 0,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_0_sf4.7.png",
       "species": "dog",
       "image_id": 0,
@@ -8457,12 +7250,6 @@
       "species": "dog",
       "image_id": 0,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_1_sf2.8.png",
-      "species": "dog",
-      "image_id": 1,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_1_sf4.7.png",
@@ -8501,12 +7288,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_2_sf2.8.png",
-      "species": "dog",
-      "image_id": 2,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_2_sf4.7.png",
       "species": "dog",
       "image_id": 2,
@@ -8541,12 +7322,6 @@
       "species": "dog",
       "image_id": 2,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_3_sf2.8.png",
-      "species": "dog",
-      "image_id": 3,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_3_sf4.7.png",
@@ -8585,12 +7360,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_4_sf2.8.png",
-      "species": "dog",
-      "image_id": 4,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_4_sf4.7.png",
       "species": "dog",
       "image_id": 4,
@@ -8625,12 +7394,6 @@
       "species": "dog",
       "image_id": 4,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_5_sf2.8.png",
-      "species": "dog",
-      "image_id": 5,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_5_sf4.7.png",
@@ -8669,12 +7432,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_6_sf2.8.png",
-      "species": "dog",
-      "image_id": 6,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_6_sf4.7.png",
       "species": "dog",
       "image_id": 6,
@@ -8709,12 +7466,6 @@
       "species": "dog",
       "image_id": 6,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_7_sf2.8.png",
-      "species": "dog",
-      "image_id": 7,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_7_sf4.7.png",
@@ -8753,12 +7504,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_8_sf2.8.png",
-      "species": "dog",
-      "image_id": 8,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_8_sf4.7.png",
       "species": "dog",
       "image_id": 8,
@@ -8793,12 +7538,6 @@
       "species": "dog",
       "image_id": 8,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_9_sf2.8.png",
-      "species": "dog",
-      "image_id": 9,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_9_sf4.7.png",
@@ -8837,12 +7576,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_10_sf2.8.png",
-      "species": "dog",
-      "image_id": 10,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_10_sf4.7.png",
       "species": "dog",
       "image_id": 10,
@@ -8877,12 +7610,6 @@
       "species": "dog",
       "image_id": 10,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_11_sf2.8.png",
-      "species": "dog",
-      "image_id": 11,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_11_sf4.7.png",
@@ -8921,12 +7648,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_12_sf2.8.png",
-      "species": "dog",
-      "image_id": 12,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_12_sf4.7.png",
       "species": "dog",
       "image_id": 12,
@@ -8961,12 +7682,6 @@
       "species": "dog",
       "image_id": 12,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_13_sf2.8.png",
-      "species": "dog",
-      "image_id": 13,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_13_sf4.7.png",
@@ -9005,12 +7720,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_14_sf2.8.png",
-      "species": "dog",
-      "image_id": 14,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_14_sf4.7.png",
       "species": "dog",
       "image_id": 14,
@@ -9045,12 +7754,6 @@
       "species": "dog",
       "image_id": 14,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_15_sf2.8.png",
-      "species": "dog",
-      "image_id": 15,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_15_sf4.7.png",
@@ -9089,12 +7792,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_16_sf2.8.png",
-      "species": "dog",
-      "image_id": 16,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_16_sf4.7.png",
       "species": "dog",
       "image_id": 16,
@@ -9129,12 +7826,6 @@
       "species": "dog",
       "image_id": 16,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_17_sf2.8.png",
-      "species": "dog",
-      "image_id": 17,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_17_sf4.7.png",
@@ -9173,12 +7864,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_18_sf2.8.png",
-      "species": "dog",
-      "image_id": 18,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_18_sf4.7.png",
       "species": "dog",
       "image_id": 18,
@@ -9213,12 +7898,6 @@
       "species": "dog",
       "image_id": 18,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_19_sf2.8.png",
-      "species": "dog",
-      "image_id": 19,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_19_sf4.7.png",
@@ -9257,12 +7936,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_20_sf2.8.png",
-      "species": "dog",
-      "image_id": 20,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_20_sf4.7.png",
       "species": "dog",
       "image_id": 20,
@@ -9297,12 +7970,6 @@
       "species": "dog",
       "image_id": 20,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_21_sf2.8.png",
-      "species": "dog",
-      "image_id": 21,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_21_sf4.7.png",
@@ -9341,12 +8008,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_22_sf2.8.png",
-      "species": "dog",
-      "image_id": 22,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_22_sf4.7.png",
       "species": "dog",
       "image_id": 22,
@@ -9381,12 +8042,6 @@
       "species": "dog",
       "image_id": 22,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_23_sf2.8.png",
-      "species": "dog",
-      "image_id": 23,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_23_sf4.7.png",
@@ -9425,12 +8080,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_24_sf2.8.png",
-      "species": "dog",
-      "image_id": 24,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_24_sf4.7.png",
       "species": "dog",
       "image_id": 24,
@@ -9465,12 +8114,6 @@
       "species": "dog",
       "image_id": 24,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_25_sf2.8.png",
-      "species": "dog",
-      "image_id": 25,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_25_sf4.7.png",
@@ -9509,12 +8152,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_26_sf2.8.png",
-      "species": "dog",
-      "image_id": 26,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_26_sf4.7.png",
       "species": "dog",
       "image_id": 26,
@@ -9549,12 +8186,6 @@
       "species": "dog",
       "image_id": 26,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_27_sf2.8.png",
-      "species": "dog",
-      "image_id": 27,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_27_sf4.7.png",
@@ -9593,12 +8224,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_28_sf2.8.png",
-      "species": "dog",
-      "image_id": 28,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_28_sf4.7.png",
       "species": "dog",
       "image_id": 28,
@@ -9633,12 +8258,6 @@
       "species": "dog",
       "image_id": 28,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_29_sf2.8.png",
-      "species": "dog",
-      "image_id": 29,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_29_sf4.7.png",
@@ -9677,12 +8296,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_30_sf2.8.png",
-      "species": "dog",
-      "image_id": 30,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_30_sf4.7.png",
       "species": "dog",
       "image_id": 30,
@@ -9717,12 +8330,6 @@
       "species": "dog",
       "image_id": 30,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_31_sf2.8.png",
-      "species": "dog",
-      "image_id": 31,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_31_sf4.7.png",
@@ -9761,12 +8368,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_32_sf2.8.png",
-      "species": "dog",
-      "image_id": 32,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_32_sf4.7.png",
       "species": "dog",
       "image_id": 32,
@@ -9801,12 +8402,6 @@
       "species": "dog",
       "image_id": 32,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_33_sf2.8.png",
-      "species": "dog",
-      "image_id": 33,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_33_sf4.7.png",
@@ -9845,12 +8440,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_34_sf2.8.png",
-      "species": "dog",
-      "image_id": 34,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_34_sf4.7.png",
       "species": "dog",
       "image_id": 34,
@@ -9885,12 +8474,6 @@
       "species": "dog",
       "image_id": 34,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_35_sf2.8.png",
-      "species": "dog",
-      "image_id": 35,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_35_sf4.7.png",
@@ -9929,12 +8512,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_36_sf2.8.png",
-      "species": "dog",
-      "image_id": 36,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_36_sf4.7.png",
       "species": "dog",
       "image_id": 36,
@@ -9969,12 +8546,6 @@
       "species": "dog",
       "image_id": 36,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_37_sf2.8.png",
-      "species": "dog",
-      "image_id": 37,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_37_sf4.7.png",
@@ -10013,12 +8584,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_38_sf2.8.png",
-      "species": "dog",
-      "image_id": 38,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_38_sf4.7.png",
       "species": "dog",
       "image_id": 38,
@@ -10053,12 +8618,6 @@
       "species": "dog",
       "image_id": 38,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_39_sf2.8.png",
-      "species": "dog",
-      "image_id": 39,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_39_sf4.7.png",
@@ -10097,12 +8656,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_40_sf2.8.png",
-      "species": "dog",
-      "image_id": 40,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_40_sf4.7.png",
       "species": "dog",
       "image_id": 40,
@@ -10137,12 +8690,6 @@
       "species": "dog",
       "image_id": 40,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_41_sf2.8.png",
-      "species": "dog",
-      "image_id": 41,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_41_sf4.7.png",
@@ -10181,12 +8728,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_42_sf2.8.png",
-      "species": "dog",
-      "image_id": 42,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_42_sf4.7.png",
       "species": "dog",
       "image_id": 42,
@@ -10221,12 +8762,6 @@
       "species": "dog",
       "image_id": 42,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_43_sf2.8.png",
-      "species": "dog",
-      "image_id": 43,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_43_sf4.7.png",
@@ -10265,12 +8800,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_44_sf2.8.png",
-      "species": "dog",
-      "image_id": 44,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_44_sf4.7.png",
       "species": "dog",
       "image_id": 44,
@@ -10305,12 +8834,6 @@
       "species": "dog",
       "image_id": 44,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_45_sf2.8.png",
-      "species": "dog",
-      "image_id": 45,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_45_sf4.7.png",
@@ -10349,12 +8872,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_46_sf2.8.png",
-      "species": "dog",
-      "image_id": 46,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_46_sf4.7.png",
       "species": "dog",
       "image_id": 46,
@@ -10389,12 +8906,6 @@
       "species": "dog",
       "image_id": 46,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_47_sf2.8.png",
-      "species": "dog",
-      "image_id": 47,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_47_sf4.7.png",
@@ -10433,12 +8944,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_48_sf2.8.png",
-      "species": "dog",
-      "image_id": 48,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_48_sf4.7.png",
       "species": "dog",
       "image_id": 48,
@@ -10473,12 +8978,6 @@
       "species": "dog",
       "image_id": 48,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_49_sf2.8.png",
-      "species": "dog",
-      "image_id": 49,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_49_sf4.7.png",
@@ -10517,12 +9016,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_50_sf2.8.png",
-      "species": "dog",
-      "image_id": 50,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_50_sf4.7.png",
       "species": "dog",
       "image_id": 50,
@@ -10557,12 +9050,6 @@
       "species": "dog",
       "image_id": 50,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_51_sf2.8.png",
-      "species": "dog",
-      "image_id": 51,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_51_sf4.7.png",
@@ -10601,12 +9088,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_52_sf2.8.png",
-      "species": "dog",
-      "image_id": 52,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_52_sf4.7.png",
       "species": "dog",
       "image_id": 52,
@@ -10641,12 +9122,6 @@
       "species": "dog",
       "image_id": 52,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_53_sf2.8.png",
-      "species": "dog",
-      "image_id": 53,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_53_sf4.7.png",
@@ -10685,12 +9160,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_54_sf2.8.png",
-      "species": "dog",
-      "image_id": 54,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_54_sf4.7.png",
       "species": "dog",
       "image_id": 54,
@@ -10725,12 +9194,6 @@
       "species": "dog",
       "image_id": 54,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_55_sf2.8.png",
-      "species": "dog",
-      "image_id": 55,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_55_sf4.7.png",
@@ -10769,12 +9232,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_56_sf2.8.png",
-      "species": "dog",
-      "image_id": 56,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_56_sf4.7.png",
       "species": "dog",
       "image_id": 56,
@@ -10809,12 +9266,6 @@
       "species": "dog",
       "image_id": 56,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_57_sf2.8.png",
-      "species": "dog",
-      "image_id": 57,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_57_sf4.7.png",
@@ -10853,12 +9304,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_58_sf2.8.png",
-      "species": "dog",
-      "image_id": 58,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_58_sf4.7.png",
       "species": "dog",
       "image_id": 58,
@@ -10893,12 +9338,6 @@
       "species": "dog",
       "image_id": 58,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_59_sf2.8.png",
-      "species": "dog",
-      "image_id": 59,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_59_sf4.7.png",
@@ -10937,12 +9376,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_60_sf2.8.png",
-      "species": "dog",
-      "image_id": 60,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_60_sf4.7.png",
       "species": "dog",
       "image_id": 60,
@@ -10977,12 +9410,6 @@
       "species": "dog",
       "image_id": 60,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_61_sf2.8.png",
-      "species": "dog",
-      "image_id": 61,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_61_sf4.7.png",
@@ -11021,12 +9448,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_62_sf2.8.png",
-      "species": "dog",
-      "image_id": 62,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_62_sf4.7.png",
       "species": "dog",
       "image_id": 62,
@@ -11061,12 +9482,6 @@
       "species": "dog",
       "image_id": 62,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_63_sf2.8.png",
-      "species": "dog",
-      "image_id": 63,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_63_sf4.7.png",
@@ -11105,12 +9520,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_64_sf2.8.png",
-      "species": "dog",
-      "image_id": 64,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_64_sf4.7.png",
       "species": "dog",
       "image_id": 64,
@@ -11145,12 +9554,6 @@
       "species": "dog",
       "image_id": 64,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_65_sf2.8.png",
-      "species": "dog",
-      "image_id": 65,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_65_sf4.7.png",
@@ -11189,12 +9592,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_66_sf2.8.png",
-      "species": "dog",
-      "image_id": 66,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_66_sf4.7.png",
       "species": "dog",
       "image_id": 66,
@@ -11229,12 +9626,6 @@
       "species": "dog",
       "image_id": 66,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_67_sf2.8.png",
-      "species": "dog",
-      "image_id": 67,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_67_sf4.7.png",
@@ -11273,12 +9664,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_68_sf2.8.png",
-      "species": "dog",
-      "image_id": 68,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_68_sf4.7.png",
       "species": "dog",
       "image_id": 68,
@@ -11313,12 +9698,6 @@
       "species": "dog",
       "image_id": 68,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_69_sf2.8.png",
-      "species": "dog",
-      "image_id": 69,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_69_sf4.7.png",
@@ -11357,12 +9736,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_70_sf2.8.png",
-      "species": "dog",
-      "image_id": 70,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_70_sf4.7.png",
       "species": "dog",
       "image_id": 70,
@@ -11397,12 +9770,6 @@
       "species": "dog",
       "image_id": 70,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_71_sf2.8.png",
-      "species": "dog",
-      "image_id": 71,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_71_sf4.7.png",
@@ -11441,12 +9808,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_72_sf2.8.png",
-      "species": "dog",
-      "image_id": 72,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_72_sf4.7.png",
       "species": "dog",
       "image_id": 72,
@@ -11481,12 +9842,6 @@
       "species": "dog",
       "image_id": 72,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_73_sf2.8.png",
-      "species": "dog",
-      "image_id": 73,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_73_sf4.7.png",
@@ -11525,12 +9880,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_74_sf2.8.png",
-      "species": "dog",
-      "image_id": 74,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_74_sf4.7.png",
       "species": "dog",
       "image_id": 74,
@@ -11565,12 +9914,6 @@
       "species": "dog",
       "image_id": 74,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_75_sf2.8.png",
-      "species": "dog",
-      "image_id": 75,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_75_sf4.7.png",
@@ -11609,12 +9952,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_76_sf2.8.png",
-      "species": "dog",
-      "image_id": 76,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_76_sf4.7.png",
       "species": "dog",
       "image_id": 76,
@@ -11649,12 +9986,6 @@
       "species": "dog",
       "image_id": 76,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_77_sf2.8.png",
-      "species": "dog",
-      "image_id": 77,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_77_sf4.7.png",
@@ -11693,12 +10024,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_78_sf2.8.png",
-      "species": "dog",
-      "image_id": 78,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_78_sf4.7.png",
       "species": "dog",
       "image_id": 78,
@@ -11733,12 +10058,6 @@
       "species": "dog",
       "image_id": 78,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_79_sf2.8.png",
-      "species": "dog",
-      "image_id": 79,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_79_sf4.7.png",
@@ -11777,12 +10096,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_80_sf2.8.png",
-      "species": "dog",
-      "image_id": 80,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_80_sf4.7.png",
       "species": "dog",
       "image_id": 80,
@@ -11817,12 +10130,6 @@
       "species": "dog",
       "image_id": 80,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_81_sf2.8.png",
-      "species": "dog",
-      "image_id": 81,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_81_sf4.7.png",
@@ -11861,12 +10168,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_82_sf2.8.png",
-      "species": "dog",
-      "image_id": 82,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_82_sf4.7.png",
       "species": "dog",
       "image_id": 82,
@@ -11901,12 +10202,6 @@
       "species": "dog",
       "image_id": 82,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_83_sf2.8.png",
-      "species": "dog",
-      "image_id": 83,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_83_sf4.7.png",
@@ -11945,12 +10240,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_84_sf2.8.png",
-      "species": "dog",
-      "image_id": 84,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_84_sf4.7.png",
       "species": "dog",
       "image_id": 84,
@@ -11985,12 +10274,6 @@
       "species": "dog",
       "image_id": 84,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_85_sf2.8.png",
-      "species": "dog",
-      "image_id": 85,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_85_sf4.7.png",
@@ -12029,12 +10312,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_86_sf2.8.png",
-      "species": "dog",
-      "image_id": 86,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_86_sf4.7.png",
       "species": "dog",
       "image_id": 86,
@@ -12069,12 +10346,6 @@
       "species": "dog",
       "image_id": 86,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_87_sf2.8.png",
-      "species": "dog",
-      "image_id": 87,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_87_sf4.7.png",
@@ -12113,12 +10384,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_88_sf2.8.png",
-      "species": "dog",
-      "image_id": 88,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_88_sf4.7.png",
       "species": "dog",
       "image_id": 88,
@@ -12153,12 +10418,6 @@
       "species": "dog",
       "image_id": 88,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_89_sf2.8.png",
-      "species": "dog",
-      "image_id": 89,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_89_sf4.7.png",
@@ -12197,12 +10456,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_90_sf2.8.png",
-      "species": "dog",
-      "image_id": 90,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_90_sf4.7.png",
       "species": "dog",
       "image_id": 90,
@@ -12237,12 +10490,6 @@
       "species": "dog",
       "image_id": 90,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_91_sf2.8.png",
-      "species": "dog",
-      "image_id": 91,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_91_sf4.7.png",
@@ -12281,12 +10528,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_92_sf2.8.png",
-      "species": "dog",
-      "image_id": 92,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_92_sf4.7.png",
       "species": "dog",
       "image_id": 92,
@@ -12321,12 +10562,6 @@
       "species": "dog",
       "image_id": 92,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_93_sf2.8.png",
-      "species": "dog",
-      "image_id": 93,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_93_sf4.7.png",
@@ -12365,12 +10600,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_94_sf2.8.png",
-      "species": "dog",
-      "image_id": 94,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_94_sf4.7.png",
       "species": "dog",
       "image_id": 94,
@@ -12405,12 +10634,6 @@
       "species": "dog",
       "image_id": 94,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_95_sf2.8.png",
-      "species": "dog",
-      "image_id": 95,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_95_sf4.7.png",
@@ -12449,12 +10672,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_96_sf2.8.png",
-      "species": "dog",
-      "image_id": 96,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_96_sf4.7.png",
       "species": "dog",
       "image_id": 96,
@@ -12489,12 +10706,6 @@
       "species": "dog",
       "image_id": 96,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_97_sf2.8.png",
-      "species": "dog",
-      "image_id": 97,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_97_sf4.7.png",
@@ -12533,12 +10744,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_98_sf2.8.png",
-      "species": "dog",
-      "image_id": 98,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_98_sf4.7.png",
       "species": "dog",
       "image_id": 98,
@@ -12573,12 +10778,6 @@
       "species": "dog",
       "image_id": 98,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_99_sf2.8.png",
-      "species": "dog",
-      "image_id": 99,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_99_sf4.7.png",
@@ -12617,12 +10816,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_100_sf2.8.png",
-      "species": "dog",
-      "image_id": 100,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_100_sf4.7.png",
       "species": "dog",
       "image_id": 100,
@@ -12657,12 +10850,6 @@
       "species": "dog",
       "image_id": 100,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_101_sf2.8.png",
-      "species": "dog",
-      "image_id": 101,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_101_sf4.7.png",
@@ -12701,12 +10888,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_102_sf2.8.png",
-      "species": "dog",
-      "image_id": 102,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_102_sf4.7.png",
       "species": "dog",
       "image_id": 102,
@@ -12741,12 +10922,6 @@
       "species": "dog",
       "image_id": 102,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_103_sf2.8.png",
-      "species": "dog",
-      "image_id": 103,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_103_sf4.7.png",
@@ -12785,12 +10960,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_104_sf2.8.png",
-      "species": "dog",
-      "image_id": 104,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_104_sf4.7.png",
       "species": "dog",
       "image_id": 104,
@@ -12825,12 +10994,6 @@
       "species": "dog",
       "image_id": 104,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_105_sf2.8.png",
-      "species": "dog",
-      "image_id": 105,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_105_sf4.7.png",
@@ -12869,12 +11032,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_106_sf2.8.png",
-      "species": "dog",
-      "image_id": 106,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_106_sf4.7.png",
       "species": "dog",
       "image_id": 106,
@@ -12909,12 +11066,6 @@
       "species": "dog",
       "image_id": 106,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_107_sf2.8.png",
-      "species": "dog",
-      "image_id": 107,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_107_sf4.7.png",
@@ -12953,12 +11104,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_108_sf2.8.png",
-      "species": "dog",
-      "image_id": 108,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_108_sf4.7.png",
       "species": "dog",
       "image_id": 108,
@@ -12993,12 +11138,6 @@
       "species": "dog",
       "image_id": 108,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_109_sf2.8.png",
-      "species": "dog",
-      "image_id": 109,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_109_sf4.7.png",
@@ -13037,12 +11176,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_110_sf2.8.png",
-      "species": "dog",
-      "image_id": 110,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_110_sf4.7.png",
       "species": "dog",
       "image_id": 110,
@@ -13077,12 +11210,6 @@
       "species": "dog",
       "image_id": 110,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_111_sf2.8.png",
-      "species": "dog",
-      "image_id": 111,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_111_sf4.7.png",
@@ -13121,12 +11248,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_112_sf2.8.png",
-      "species": "dog",
-      "image_id": 112,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_112_sf4.7.png",
       "species": "dog",
       "image_id": 112,
@@ -13161,12 +11282,6 @@
       "species": "dog",
       "image_id": 112,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_113_sf2.8.png",
-      "species": "dog",
-      "image_id": 113,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_113_sf4.7.png",
@@ -13205,12 +11320,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_114_sf2.8.png",
-      "species": "dog",
-      "image_id": 114,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_114_sf4.7.png",
       "species": "dog",
       "image_id": 114,
@@ -13245,12 +11354,6 @@
       "species": "dog",
       "image_id": 114,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_115_sf2.8.png",
-      "species": "dog",
-      "image_id": 115,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_115_sf4.7.png",
@@ -13289,12 +11392,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_116_sf2.8.png",
-      "species": "dog",
-      "image_id": 116,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_116_sf4.7.png",
       "species": "dog",
       "image_id": 116,
@@ -13329,12 +11426,6 @@
       "species": "dog",
       "image_id": 116,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_117_sf2.8.png",
-      "species": "dog",
-      "image_id": 117,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_117_sf4.7.png",
@@ -13373,12 +11464,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_118_sf2.8.png",
-      "species": "dog",
-      "image_id": 118,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_118_sf4.7.png",
       "species": "dog",
       "image_id": 118,
@@ -13413,12 +11498,6 @@
       "species": "dog",
       "image_id": 118,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_119_sf2.8.png",
-      "species": "dog",
-      "image_id": 119,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_119_sf4.7.png",
@@ -13457,12 +11536,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_120_sf2.8.png",
-      "species": "dog",
-      "image_id": 120,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_120_sf4.7.png",
       "species": "dog",
       "image_id": 120,
@@ -13497,12 +11570,6 @@
       "species": "dog",
       "image_id": 120,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_121_sf2.8.png",
-      "species": "dog",
-      "image_id": 121,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_121_sf4.7.png",
@@ -13541,12 +11608,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_122_sf2.8.png",
-      "species": "dog",
-      "image_id": 122,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_122_sf4.7.png",
       "species": "dog",
       "image_id": 122,
@@ -13581,12 +11642,6 @@
       "species": "dog",
       "image_id": 122,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_123_sf2.8.png",
-      "species": "dog",
-      "image_id": 123,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_123_sf4.7.png",
@@ -13625,12 +11680,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_124_sf2.8.png",
-      "species": "dog",
-      "image_id": 124,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_124_sf4.7.png",
       "species": "dog",
       "image_id": 124,
@@ -13665,12 +11714,6 @@
       "species": "dog",
       "image_id": 124,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_125_sf2.8.png",
-      "species": "dog",
-      "image_id": 125,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_125_sf4.7.png",
@@ -13709,12 +11752,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_126_sf2.8.png",
-      "species": "dog",
-      "image_id": 126,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_126_sf4.7.png",
       "species": "dog",
       "image_id": 126,
@@ -13749,12 +11786,6 @@
       "species": "dog",
       "image_id": 126,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_127_sf2.8.png",
-      "species": "dog",
-      "image_id": 127,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_127_sf4.7.png",
@@ -13793,12 +11824,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_128_sf2.8.png",
-      "species": "dog",
-      "image_id": 128,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_128_sf4.7.png",
       "species": "dog",
       "image_id": 128,
@@ -13833,12 +11858,6 @@
       "species": "dog",
       "image_id": 128,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_129_sf2.8.png",
-      "species": "dog",
-      "image_id": 129,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_129_sf4.7.png",
@@ -13877,12 +11896,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_130_sf2.8.png",
-      "species": "dog",
-      "image_id": 130,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_130_sf4.7.png",
       "species": "dog",
       "image_id": 130,
@@ -13917,12 +11930,6 @@
       "species": "dog",
       "image_id": 130,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_131_sf2.8.png",
-      "species": "dog",
-      "image_id": 131,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_131_sf4.7.png",
@@ -13961,12 +11968,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_132_sf2.8.png",
-      "species": "dog",
-      "image_id": 132,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_132_sf4.7.png",
       "species": "dog",
       "image_id": 132,
@@ -14001,12 +12002,6 @@
       "species": "dog",
       "image_id": 132,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_133_sf2.8.png",
-      "species": "dog",
-      "image_id": 133,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_133_sf4.7.png",
@@ -14045,12 +12040,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_134_sf2.8.png",
-      "species": "dog",
-      "image_id": 134,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_134_sf4.7.png",
       "species": "dog",
       "image_id": 134,
@@ -14085,12 +12074,6 @@
       "species": "dog",
       "image_id": 134,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_135_sf2.8.png",
-      "species": "dog",
-      "image_id": 135,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_135_sf4.7.png",
@@ -14129,12 +12112,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_136_sf2.8.png",
-      "species": "dog",
-      "image_id": 136,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_136_sf4.7.png",
       "species": "dog",
       "image_id": 136,
@@ -14169,12 +12146,6 @@
       "species": "dog",
       "image_id": 136,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_137_sf2.8.png",
-      "species": "dog",
-      "image_id": 137,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_137_sf4.7.png",
@@ -14213,12 +12184,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_138_sf2.8.png",
-      "species": "dog",
-      "image_id": 138,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_138_sf4.7.png",
       "species": "dog",
       "image_id": 138,
@@ -14253,12 +12218,6 @@
       "species": "dog",
       "image_id": 138,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_139_sf2.8.png",
-      "species": "dog",
-      "image_id": 139,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_139_sf4.7.png",
@@ -14297,12 +12256,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_140_sf2.8.png",
-      "species": "dog",
-      "image_id": 140,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_140_sf4.7.png",
       "species": "dog",
       "image_id": 140,
@@ -14337,12 +12290,6 @@
       "species": "dog",
       "image_id": 140,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_141_sf2.8.png",
-      "species": "dog",
-      "image_id": 141,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_141_sf4.7.png",
@@ -14381,12 +12328,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_142_sf2.8.png",
-      "species": "dog",
-      "image_id": 142,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_142_sf4.7.png",
       "species": "dog",
       "image_id": 142,
@@ -14421,12 +12362,6 @@
       "species": "dog",
       "image_id": 142,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_143_sf2.8.png",
-      "species": "dog",
-      "image_id": 143,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_143_sf4.7.png",
@@ -14465,12 +12400,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_144_sf2.8.png",
-      "species": "dog",
-      "image_id": 144,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_144_sf4.7.png",
       "species": "dog",
       "image_id": 144,
@@ -14505,12 +12434,6 @@
       "species": "dog",
       "image_id": 144,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_145_sf2.8.png",
-      "species": "dog",
-      "image_id": 145,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_145_sf4.7.png",
@@ -14549,12 +12472,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_146_sf2.8.png",
-      "species": "dog",
-      "image_id": 146,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_146_sf4.7.png",
       "species": "dog",
       "image_id": 146,
@@ -14589,12 +12506,6 @@
       "species": "dog",
       "image_id": 146,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_147_sf2.8.png",
-      "species": "dog",
-      "image_id": 147,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_147_sf4.7.png",
@@ -14633,12 +12544,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_148_sf2.8.png",
-      "species": "dog",
-      "image_id": 148,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_148_sf4.7.png",
       "species": "dog",
       "image_id": 148,
@@ -14673,12 +12578,6 @@
       "species": "dog",
       "image_id": 148,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_149_sf2.8.png",
-      "species": "dog",
-      "image_id": 149,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_149_sf4.7.png",
@@ -14717,12 +12616,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_150_sf2.8.png",
-      "species": "dog",
-      "image_id": 150,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_150_sf4.7.png",
       "species": "dog",
       "image_id": 150,
@@ -14757,12 +12650,6 @@
       "species": "dog",
       "image_id": 150,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_151_sf2.8.png",
-      "species": "dog",
-      "image_id": 151,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_151_sf4.7.png",
@@ -14801,12 +12688,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_152_sf2.8.png",
-      "species": "dog",
-      "image_id": 152,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_152_sf4.7.png",
       "species": "dog",
       "image_id": 152,
@@ -14841,12 +12722,6 @@
       "species": "dog",
       "image_id": 152,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_153_sf2.8.png",
-      "species": "dog",
-      "image_id": 153,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_153_sf4.7.png",
@@ -14885,12 +12760,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_154_sf2.8.png",
-      "species": "dog",
-      "image_id": 154,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_154_sf4.7.png",
       "species": "dog",
       "image_id": 154,
@@ -14925,12 +12794,6 @@
       "species": "dog",
       "image_id": 154,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_155_sf2.8.png",
-      "species": "dog",
-      "image_id": 155,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_155_sf4.7.png",
@@ -14969,12 +12832,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_156_sf2.8.png",
-      "species": "dog",
-      "image_id": 156,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_156_sf4.7.png",
       "species": "dog",
       "image_id": 156,
@@ -15009,12 +12866,6 @@
       "species": "dog",
       "image_id": 156,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_157_sf2.8.png",
-      "species": "dog",
-      "image_id": 157,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_157_sf4.7.png",
@@ -15053,12 +12904,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_158_sf2.8.png",
-      "species": "dog",
-      "image_id": 158,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_158_sf4.7.png",
       "species": "dog",
       "image_id": 158,
@@ -15093,12 +12938,6 @@
       "species": "dog",
       "image_id": 158,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_159_sf2.8.png",
-      "species": "dog",
-      "image_id": 159,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_159_sf4.7.png",
@@ -15137,12 +12976,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_160_sf2.8.png",
-      "species": "dog",
-      "image_id": 160,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_160_sf4.7.png",
       "species": "dog",
       "image_id": 160,
@@ -15177,12 +13010,6 @@
       "species": "dog",
       "image_id": 160,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_161_sf2.8.png",
-      "species": "dog",
-      "image_id": 161,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_161_sf4.7.png",
@@ -15221,12 +13048,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_162_sf2.8.png",
-      "species": "dog",
-      "image_id": 162,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_162_sf4.7.png",
       "species": "dog",
       "image_id": 162,
@@ -15261,12 +13082,6 @@
       "species": "dog",
       "image_id": 162,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_163_sf2.8.png",
-      "species": "dog",
-      "image_id": 163,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_163_sf4.7.png",
@@ -15305,12 +13120,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_164_sf2.8.png",
-      "species": "dog",
-      "image_id": 164,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_164_sf4.7.png",
       "species": "dog",
       "image_id": 164,
@@ -15345,12 +13154,6 @@
       "species": "dog",
       "image_id": 164,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_165_sf2.8.png",
-      "species": "dog",
-      "image_id": 165,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_165_sf4.7.png",
@@ -15389,12 +13192,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_166_sf2.8.png",
-      "species": "dog",
-      "image_id": 166,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_166_sf4.7.png",
       "species": "dog",
       "image_id": 166,
@@ -15429,12 +13226,6 @@
       "species": "dog",
       "image_id": 166,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_167_sf2.8.png",
-      "species": "dog",
-      "image_id": 167,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_167_sf4.7.png",
@@ -15473,12 +13264,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_168_sf2.8.png",
-      "species": "dog",
-      "image_id": 168,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_168_sf4.7.png",
       "species": "dog",
       "image_id": 168,
@@ -15513,12 +13298,6 @@
       "species": "dog",
       "image_id": 168,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_169_sf2.8.png",
-      "species": "dog",
-      "image_id": 169,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_169_sf4.7.png",
@@ -15557,12 +13336,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_170_sf2.8.png",
-      "species": "dog",
-      "image_id": 170,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_170_sf4.7.png",
       "species": "dog",
       "image_id": 170,
@@ -15597,12 +13370,6 @@
       "species": "dog",
       "image_id": 170,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_171_sf2.8.png",
-      "species": "dog",
-      "image_id": 171,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_171_sf4.7.png",
@@ -15641,12 +13408,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_172_sf2.8.png",
-      "species": "dog",
-      "image_id": 172,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_172_sf4.7.png",
       "species": "dog",
       "image_id": 172,
@@ -15681,12 +13442,6 @@
       "species": "dog",
       "image_id": 172,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_173_sf2.8.png",
-      "species": "dog",
-      "image_id": 173,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_173_sf4.7.png",
@@ -15725,12 +13480,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_174_sf2.8.png",
-      "species": "dog",
-      "image_id": 174,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_174_sf4.7.png",
       "species": "dog",
       "image_id": 174,
@@ -15765,12 +13514,6 @@
       "species": "dog",
       "image_id": 174,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_175_sf2.8.png",
-      "species": "dog",
-      "image_id": 175,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_175_sf4.7.png",
@@ -15809,12 +13552,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_176_sf2.8.png",
-      "species": "dog",
-      "image_id": 176,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_176_sf4.7.png",
       "species": "dog",
       "image_id": 176,
@@ -15849,12 +13586,6 @@
       "species": "dog",
       "image_id": 176,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_177_sf2.8.png",
-      "species": "dog",
-      "image_id": 177,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_177_sf4.7.png",
@@ -15893,12 +13624,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_178_sf2.8.png",
-      "species": "dog",
-      "image_id": 178,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_178_sf4.7.png",
       "species": "dog",
       "image_id": 178,
@@ -15933,12 +13658,6 @@
       "species": "dog",
       "image_id": 178,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_179_sf2.8.png",
-      "species": "dog",
-      "image_id": 179,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_179_sf4.7.png",
@@ -15977,12 +13696,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_180_sf2.8.png",
-      "species": "dog",
-      "image_id": 180,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_180_sf4.7.png",
       "species": "dog",
       "image_id": 180,
@@ -16017,12 +13730,6 @@
       "species": "dog",
       "image_id": 180,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_181_sf2.8.png",
-      "species": "dog",
-      "image_id": 181,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_181_sf4.7.png",
@@ -16061,12 +13768,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_182_sf2.8.png",
-      "species": "dog",
-      "image_id": 182,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_182_sf4.7.png",
       "species": "dog",
       "image_id": 182,
@@ -16101,12 +13802,6 @@
       "species": "dog",
       "image_id": 182,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_183_sf2.8.png",
-      "species": "dog",
-      "image_id": 183,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_183_sf4.7.png",
@@ -16145,12 +13840,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_184_sf2.8.png",
-      "species": "dog",
-      "image_id": 184,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_184_sf4.7.png",
       "species": "dog",
       "image_id": 184,
@@ -16185,12 +13874,6 @@
       "species": "dog",
       "image_id": 184,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_185_sf2.8.png",
-      "species": "dog",
-      "image_id": 185,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_185_sf4.7.png",
@@ -16229,12 +13912,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_186_sf2.8.png",
-      "species": "dog",
-      "image_id": 186,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_186_sf4.7.png",
       "species": "dog",
       "image_id": 186,
@@ -16269,12 +13946,6 @@
       "species": "dog",
       "image_id": 186,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_187_sf2.8.png",
-      "species": "dog",
-      "image_id": 187,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_187_sf4.7.png",
@@ -16313,12 +13984,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_188_sf2.8.png",
-      "species": "dog",
-      "image_id": 188,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_188_sf4.7.png",
       "species": "dog",
       "image_id": 188,
@@ -16353,12 +14018,6 @@
       "species": "dog",
       "image_id": 188,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_189_sf2.8.png",
-      "species": "dog",
-      "image_id": 189,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_189_sf4.7.png",
@@ -16397,12 +14056,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_190_sf2.8.png",
-      "species": "dog",
-      "image_id": 190,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_190_sf4.7.png",
       "species": "dog",
       "image_id": 190,
@@ -16437,12 +14090,6 @@
       "species": "dog",
       "image_id": 190,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_191_sf2.8.png",
-      "species": "dog",
-      "image_id": 191,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_191_sf4.7.png",
@@ -16481,12 +14128,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_192_sf2.8.png",
-      "species": "dog",
-      "image_id": 192,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_192_sf4.7.png",
       "species": "dog",
       "image_id": 192,
@@ -16521,12 +14162,6 @@
       "species": "dog",
       "image_id": 192,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_193_sf2.8.png",
-      "species": "dog",
-      "image_id": 193,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_193_sf4.7.png",
@@ -16565,12 +14200,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_194_sf2.8.png",
-      "species": "dog",
-      "image_id": 194,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_194_sf4.7.png",
       "species": "dog",
       "image_id": 194,
@@ -16605,12 +14234,6 @@
       "species": "dog",
       "image_id": 194,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_195_sf2.8.png",
-      "species": "dog",
-      "image_id": 195,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_195_sf4.7.png",
@@ -16649,12 +14272,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_196_sf2.8.png",
-      "species": "dog",
-      "image_id": 196,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_196_sf4.7.png",
       "species": "dog",
       "image_id": 196,
@@ -16689,12 +14306,6 @@
       "species": "dog",
       "image_id": 196,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_197_sf2.8.png",
-      "species": "dog",
-      "image_id": 197,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_197_sf4.7.png",
@@ -16733,12 +14344,6 @@
       "center_sf_cimg": 64.0
     },
     {
-      "filename": "dog\\dog_198_sf2.8.png",
-      "species": "dog",
-      "image_id": 198,
-      "center_sf_cimg": 2.8
-    },
-    {
       "filename": "dog\\dog_198_sf4.7.png",
       "species": "dog",
       "image_id": 198,
@@ -16773,12 +14378,6 @@
       "species": "dog",
       "image_id": 198,
       "center_sf_cimg": 64.0
-    },
-    {
-      "filename": "dog\\dog_199_sf2.8.png",
-      "species": "dog",
-      "image_id": 199,
-      "center_sf_cimg": 2.8
     },
     {
       "filename": "dog\\dog_199_sf4.7.png",
