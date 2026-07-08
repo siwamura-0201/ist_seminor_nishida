@@ -57,6 +57,8 @@ psychoJS.start({
 
 psychoJS.experimentLogger.setLevel(core.Logger.ServerLevel.EXP);
 
+
+var frameDur;
 async function updateInfo() {
   expInfo['date'] = util.MonotonicClock.getDateStr();  // add a simple timestamp
   expInfo['expName'] = expName;
@@ -78,6 +80,37 @@ async function updateInfo() {
   return Scheduler.Event.NEXT;
 }
 
+
+var instructionClock;
+var text_1;
+var key_resp_1;
+var blockClock;
+var text_2;
+var key_resp_2;
+var trialClock;
+var counter;
+var N;
+var n_cond;
+var n_trials;
+var half;
+var block;
+var stim_nums;
+var cond;
+var sub;
+var trials;
+var cond_shuffled;
+var sub_shuffled;
+var polygon_1;
+var image;
+var mask;
+var key_resp_3;
+var feedbackClock;
+var text_3;
+var thankClock;
+var text_4;
+var key_resp_4;
+var globalClock;
+var routineTimer;
 async function experimentInit() {
   // Initialize components for Routine "instruction"
   instructionClock = new util.Clock();
@@ -111,14 +144,13 @@ async function experimentInit() {
   
   // Initialize components for Routine "trial"
   trialClock = new util.Clock();
-  import * as np from 'numpy';
-  import * as rand from 'random';
-  var N, block, cond, cond_shuffled, counter, half, n_cond, n_trials, sub, sub_shuffled, trials;
   counter = 0;
   N = 40;
   n_cond = 6;
   n_trials = (N * n_cond);
   half = Number.parseInt((N / 2));
+  block = [];
+  stim_nums = [];
   cond = [];
   for (var c, _pj_c = 0, _pj_a = util.range(n_cond), _pj_b = _pj_a.length; (_pj_c < _pj_b); _pj_c += 1) {
       c = _pj_a[_pj_c];
@@ -130,7 +162,6 @@ async function experimentInit() {
   sub = [];
   for (var c, _pj_c = 0, _pj_a = util.range(n_cond), _pj_b = _pj_a.length; (_pj_c < _pj_b); _pj_c += 1) {
       c = _pj_a[_pj_c];
-      block = [];
       for (var i, _pj_f = 0, _pj_d = util.range(half), _pj_e = _pj_d.length; (_pj_f < _pj_e); _pj_f += 1) {
           i = _pj_d[_pj_f];
           block.push(1);
@@ -139,7 +170,7 @@ async function experimentInit() {
           i = _pj_d[_pj_f];
           block.push(2);
       }
-      np.random.shuffle(block);
+      util.shuffle(block);
       for (var i, _pj_f = 0, _pj_d = util.range(N), _pj_e = _pj_d.length; (_pj_f < _pj_e); _pj_f += 1) {
           i = _pj_d[_pj_f];
           sub.push(block[i]);
@@ -150,13 +181,18 @@ async function experimentInit() {
       i = _pj_a[_pj_c];
       trials.push([cond[i], sub[i]]);
   }
-  np.random.shuffle(trials);
+  util.shuffle(trials);
   cond_shuffled = [];
   sub_shuffled = [];
   for (var i, _pj_c = 0, _pj_a = util.range(n_trials), _pj_b = _pj_a.length; (_pj_c < _pj_b); _pj_c += 1) {
       i = _pj_a[_pj_c];
       cond_shuffled.push(trials[i][0]);
       sub_shuffled.push(trials[i][1]);
+  }
+  for (var i, _pj_c = 0, _pj_a = util.range(n_trials), _pj_b = _pj_a.length; (_pj_c < _pj_b); _pj_c += 1) {
+      i = _pj_a[_pj_c];
+      stim = stim_num = Number.parseInt((Math.random() * 200));
+      stim_nums.push(stim);
   }
   
   polygon_1 = new visual.ShapeStim ({
@@ -223,6 +259,12 @@ async function experimentInit() {
   return Scheduler.Event.NEXT;
 }
 
+
+var t;
+var frameN;
+var continueRoutine;
+var _key_resp_1_allKeys;
+var instructionComponents;
 function instructionRoutineBegin(snapshot) {
   return async function () {
     TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
@@ -248,6 +290,7 @@ function instructionRoutineBegin(snapshot) {
     return Scheduler.Event.NEXT;
   }
 }
+
 
 function instructionRoutineEachFrame() {
   return async function () {
@@ -316,6 +359,7 @@ function instructionRoutineEachFrame() {
   };
 }
 
+
 function instructionRoutineEnd() {
   return async function () {
     //------Ending Routine 'instruction'-------
@@ -342,6 +386,9 @@ function instructionRoutineEnd() {
   };
 }
 
+
+var blocks;
+var currentLoop;
 function blocksLoopBegin(blocksLoopScheduler, snapshot) {
   return async function() {
     TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
@@ -376,6 +423,7 @@ function blocksLoopBegin(blocksLoopScheduler, snapshot) {
   }
 }
 
+
 function trialsLoopBegin(trialsLoopScheduler, snapshot) {
   return async function() {
     TrialHandler.fromSnapshot(snapshot); // update internal variables (.thisN etc) of the loop
@@ -383,7 +431,7 @@ function trialsLoopBegin(trialsLoopScheduler, snapshot) {
     // set up handler to look after randomisation of conditions etc
     trials = new TrialHandler({
       psychoJS: psychoJS,
-      nReps: 80, method: TrialHandler.Method.SEQUENTIAL,
+      nReps: 60, method: TrialHandler.Method.SEQUENTIAL,
       extraInfo: expInfo, originPath: undefined,
       trialList: undefined,
       seed: undefined, name: 'trials'
@@ -409,11 +457,13 @@ function trialsLoopBegin(trialsLoopScheduler, snapshot) {
   }
 }
 
+
 async function trialsLoopEnd() {
   psychoJS.experiment.removeLoop(trials);
 
   return Scheduler.Event.NEXT;
 }
+
 
 async function blocksLoopEnd() {
   psychoJS.experiment.removeLoop(blocks);
@@ -421,6 +471,9 @@ async function blocksLoopEnd() {
   return Scheduler.Event.NEXT;
 }
 
+
+var _key_resp_2_allKeys;
+var blockComponents;
 function blockRoutineBegin(snapshot) {
   return async function () {
     TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
@@ -446,6 +499,7 @@ function blockRoutineBegin(snapshot) {
     return Scheduler.Event.NEXT;
   }
 }
+
 
 function blockRoutineEachFrame() {
   return async function () {
@@ -514,6 +568,7 @@ function blockRoutineEachFrame() {
   };
 }
 
+
 function blockRoutineEnd() {
   return async function () {
     //------Ending Routine 'block'-------
@@ -540,6 +595,16 @@ function blockRoutineEnd() {
   };
 }
 
+
+var i;
+var j;
+var stim_num;
+var mask_num;
+var category;
+var correctAns;
+var sf;
+var _key_resp_3_allKeys;
+var trialComponents;
 function trialRoutineBegin(snapshot) {
   return async function () {
     TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
@@ -552,8 +617,8 @@ function trialRoutineBegin(snapshot) {
     // update component parameters for each repeat
     i = cond_shuffled[counter];
     j = sub_shuffled[counter];
-    stim_num = rand.randint(0, 199);
-    mask_num = rand.randint(1, 4);
+    stim_num = stim_nums[counter];
+    mask_num = (Number.parseInt((Math.random() * 4)) + 1);
     if ((j === 1)) {
         category = "cat";
         correctAns = "a";
@@ -607,6 +672,7 @@ function trialRoutineBegin(snapshot) {
   }
 }
 
+
 function trialRoutineEachFrame() {
   return async function () {
     //------Loop for each frame of Routine 'trial'-------
@@ -624,12 +690,12 @@ function trialRoutineEachFrame() {
       polygon_1.setAutoDraw(true);
     }
 
-    if (polygon_1.status === PsychoJS.Status.STARTED && frameN >= 10) {
+    if (polygon_1.status === PsychoJS.Status.STARTED && frameN >= 20) {
       polygon_1.setAutoDraw(false);
     }
     
     // *image* updates
-    if (frameN >= 10 && image.status === PsychoJS.Status.NOT_STARTED) {
+    if (frameN >= 20 && image.status === PsychoJS.Status.NOT_STARTED) {
       // keep track of start time/frame for later
       image.tStart = t;  // (not accounting for frame time here)
       image.frameNStart = frameN;  // exact frame index
@@ -642,7 +708,7 @@ function trialRoutineEachFrame() {
     }
     
     // *mask* updates
-    if (frameN >= 19 && mask.status === PsychoJS.Status.NOT_STARTED) {
+    if (frameN >= 28 && mask.status === PsychoJS.Status.NOT_STARTED) {
       // keep track of start time/frame for later
       mask.tStart = t;  // (not accounting for frame time here)
       mask.frameNStart = frameN;  // exact frame index
@@ -708,6 +774,7 @@ function trialRoutineEachFrame() {
   };
 }
 
+
 function trialRoutineEnd() {
   return async function () {
     //------Ending Routine 'trial'-------
@@ -750,6 +817,8 @@ function trialRoutineEnd() {
   };
 }
 
+
+var feedbackComponents;
 function feedbackRoutineBegin(snapshot) {
   return async function () {
     TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
@@ -772,6 +841,7 @@ function feedbackRoutineBegin(snapshot) {
     return Scheduler.Event.NEXT;
   }
 }
+
 
 function feedbackRoutineEachFrame() {
   return async function () {
@@ -819,6 +889,7 @@ function feedbackRoutineEachFrame() {
   };
 }
 
+
 function feedbackRoutineEnd() {
   return async function () {
     //------Ending Routine 'feedback'-------
@@ -834,6 +905,9 @@ function feedbackRoutineEnd() {
   };
 }
 
+
+var _key_resp_4_allKeys;
+var thankComponents;
 function thankRoutineBegin(snapshot) {
   return async function () {
     TrialHandler.fromSnapshot(snapshot); // ensure that .thisN vals are up to date
@@ -859,6 +933,7 @@ function thankRoutineBegin(snapshot) {
     return Scheduler.Event.NEXT;
   }
 }
+
 
 function thankRoutineEachFrame() {
   return async function () {
@@ -934,6 +1009,7 @@ function thankRoutineEachFrame() {
   };
 }
 
+
 function thankRoutineEnd() {
   return async function () {
     //------Ending Routine 'thank'-------
@@ -960,6 +1036,7 @@ function thankRoutineEnd() {
   };
 }
 
+
 function endLoopIteration(scheduler, snapshot) {
   // ------Prepare for next entry------
   return async function () {
@@ -982,12 +1059,14 @@ function endLoopIteration(scheduler, snapshot) {
   };
 }
 
+
 function importConditions(currentLoop) {
   return async function () {
     psychoJS.importAttributes(currentLoop.getCurrentTrial());
     return Scheduler.Event.NEXT;
     };
 }
+
 
 async function quitPsychoJS(message, isCompleted) {
   // Check for and save orphaned data
